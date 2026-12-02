@@ -2,7 +2,7 @@
   "term": "2027SP",
   "term_label": "Spring 2027",
   "banner_term_code": "202710",
-  "imported_at": "2026-11-01T13:31:17Z",
+  "imported_at": "2026-12-02T02:47:22Z",
   "source": "https://ssb.mtsu.edu/pls/PROD/bwckschd.p_disp_dyn_sched",
   "subjects": [
     "ENGR",
@@ -1695,7 +1695,7 @@
       "schedule_type": "Research",
       "instructional_method": "Independent Study",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Marea Joy Blake",
       "meetings": []
     },
     {
@@ -1707,7 +1707,7 @@
       "schedule_type": "Research",
       "instructional_method": "Independent Study",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Vichuda Kaveparsit Hunter",
       "meetings": []
     },
     {
@@ -1731,7 +1731,7 @@
       "schedule_type": "Research",
       "instructional_method": "Independent Study",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Beng Guat Ooi",
       "meetings": []
     },
     {
@@ -1962,7 +1962,7 @@
           "days": "MWF",
           "start": "08:00",
           "end": "08:55",
-          "location": "WISER PATTEN SCIENCE HALL 200",
+          "location": "BUSINESS AND AEROSPACE BLDG S270",
           "start_date": "2027-01-19",
           "end_date": "2027-05-06"
         }
@@ -2270,7 +2270,7 @@
       "schedule_type": "Research",
       "instructional_method": "Independent Study",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Kevin L Bicker",
       "meetings": []
     },
     {
@@ -2282,7 +2282,7 @@
       "schedule_type": "Research",
       "instructional_method": "Independent Study",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Paul C Kline",
       "meetings": []
     },
     {
@@ -2294,7 +2294,7 @@
       "schedule_type": "Research",
       "instructional_method": "Independent Study",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Ngee S Chong",
       "meetings": []
     },
     {
@@ -2306,7 +2306,7 @@
       "schedule_type": "Research",
       "instructional_method": "Independent Study",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Beng Guat Ooi",
       "meetings": []
     },
     {
@@ -2318,7 +2318,7 @@
       "schedule_type": "Research",
       "instructional_method": "Independent Study",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Marea Joy Blake",
       "meetings": []
     },
     {
@@ -2330,7 +2330,7 @@
       "schedule_type": "Research",
       "instructional_method": "Independent Study",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Chengshan Wang",
       "meetings": []
     },
     {
@@ -2366,7 +2366,7 @@
       "schedule_type": "Research",
       "instructional_method": "Independent Study",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Beng Guat Ooi",
       "meetings": []
     },
     {
@@ -2378,7 +2378,7 @@
       "schedule_type": "Research",
       "instructional_method": "Independent Study",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Paul C Kline",
       "meetings": []
     },
     {
@@ -2390,7 +2390,7 @@
       "schedule_type": "Research",
       "instructional_method": "Independent Study",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Richard Wayne Nagorski",
       "meetings": []
     },
     {
@@ -2402,7 +2402,7 @@
       "schedule_type": "Research",
       "instructional_method": "Independent Study",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Andrienne C Friedli",
       "meetings": []
     },
     {
@@ -2414,7 +2414,7 @@
       "schedule_type": "Research",
       "instructional_method": "Independent Study",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Souvik Banerjee",
       "meetings": []
     },
     {
@@ -2450,7 +2450,7 @@
       "schedule_type": "Research",
       "instructional_method": "Independent Study",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Souvik Banerjee",
       "meetings": []
     },
     {
@@ -2510,7 +2510,7 @@
       "schedule_type": "Research",
       "instructional_method": "Independent Study",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Souvik Banerjee",
       "meetings": []
     },
     {
@@ -2831,7 +2831,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Donald A Burden",
       "meetings": [
         {
           "days": "TR",
@@ -2848,6 +2848,27 @@
       "course": "CHEM 4520",
       "section": "002",
       "title": "Topics in Biochemistry: Food",
+      "credits": 3,
+      "schedule_type": "Lecture",
+      "instructional_method": "Conventional Methodology",
+      "part_of_term": "1",
+      "instructor": "TBA",
+      "meetings": [
+        {
+          "days": "TR",
+          "start": "11:20",
+          "end": "12:45",
+          "location": "TBA",
+          "start_date": "2027-01-19",
+          "end_date": "2027-05-06"
+        }
+      ]
+    },
+    {
+      "crn": "16781",
+      "course": "CHEM 4520",
+      "section": "003",
+      "title": "Topics in Biochemistry: Bio Physical",
       "credits": 3,
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
@@ -2873,7 +2894,7 @@
       "schedule_type": "Laboratory",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Donald A Burden",
       "meetings": [
         {
           "days": "T",
@@ -3020,7 +3041,7 @@
       "schedule_type": "Research",
       "instructional_method": "Independent Study",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Kevin L Bicker",
       "meetings": []
     },
     {
@@ -3032,7 +3053,7 @@
       "schedule_type": "Research",
       "instructional_method": "Independent Study",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Scott T Handy",
       "meetings": []
     },
     {
@@ -3044,7 +3065,7 @@
       "schedule_type": "Research",
       "instructional_method": "Independent Study",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Scott T Handy",
       "meetings": []
     },
     {
@@ -3206,7 +3227,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Donald A Burden",
       "meetings": [
         {
           "days": "TR",
@@ -3223,6 +3244,27 @@
       "course": "CHEM 6520",
       "section": "002",
       "title": "Topics in Biochemistry: Food",
+      "credits": 3,
+      "schedule_type": "Lecture",
+      "instructional_method": "Conventional Methodology",
+      "part_of_term": "1",
+      "instructor": "TBA",
+      "meetings": [
+        {
+          "days": "TR",
+          "start": "11:20",
+          "end": "12:45",
+          "location": "TBA",
+          "start_date": "2027-01-19",
+          "end_date": "2027-05-06"
+        }
+      ]
+    },
+    {
+      "crn": "16782",
+      "course": "CHEM 6520",
+      "section": "003",
+      "title": "Topics in Biochemistry: Bio Physical",
       "credits": 3,
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
@@ -3248,7 +3290,7 @@
       "schedule_type": "Laboratory",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Donald A Burden",
       "meetings": [
         {
           "days": "T",
@@ -3290,7 +3332,7 @@
       "schedule_type": "Masters Thesis",
       "instructional_method": "Thesis",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Chengshan Wang",
       "meetings": []
     },
     {
@@ -3302,7 +3344,7 @@
       "schedule_type": "Masters Thesis",
       "instructional_method": "Thesis",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Richard Wayne Nagorski",
       "meetings": []
     },
     {
@@ -3314,7 +3356,7 @@
       "schedule_type": "Masters Thesis",
       "instructional_method": "Thesis",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Marea Joy Blake",
       "meetings": []
     },
     {
@@ -3362,7 +3404,7 @@
       "schedule_type": "Masters Thesis",
       "instructional_method": "Thesis",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Padhuk Gamaralalage Gayan Senavirathne",
       "meetings": []
     },
     {
@@ -3386,7 +3428,7 @@
       "schedule_type": "Masters Thesis",
       "instructional_method": "Thesis",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Kathryn Hosbein Cottone",
       "meetings": []
     },
     {
@@ -3410,7 +3452,7 @@
       "schedule_type": "Masters Thesis",
       "instructional_method": "Thesis",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Kevin L Bicker",
       "meetings": []
     },
     {
@@ -3438,15 +3480,135 @@
       "meetings": []
     },
     {
-      "crn": "15321",
-      "course": "CHEM 7800",
-      "section": "001",
-      "title": "Chemistry Internship",
+      "crn": "16812",
+      "course": "CHEM 6640",
+      "section": "014",
+      "title": "Thesis Research",
       "credits": 3,
-      "schedule_type": "Practicum",
-      "instructional_method": "Studnt tchng/field super/co-op",
+      "schedule_type": "Masters Thesis",
+      "instructional_method": "Thesis",
       "part_of_term": "1",
-      "instructor": "Justin Mark Miller",
+      "instructor": "Jan Halamek",
+      "meetings": []
+    },
+    {
+      "crn": "16863",
+      "course": "CHEM 6640",
+      "section": "015",
+      "title": "Thesis Research",
+      "credits": 3,
+      "schedule_type": "Masters Thesis",
+      "instructional_method": "Thesis",
+      "part_of_term": "1",
+      "instructor": "Kevin L Bicker",
+      "meetings": []
+    },
+    {
+      "crn": "16874",
+      "course": "CHEM 6640",
+      "section": "016",
+      "title": "Thesis Research",
+      "credits": 3,
+      "schedule_type": "Masters Thesis",
+      "instructional_method": "Thesis",
+      "part_of_term": "1",
+      "instructor": "Padhuk Gamaralalage Gayan Senavirathne",
+      "meetings": []
+    },
+    {
+      "crn": "16911",
+      "course": "CHEM 6640",
+      "section": "017",
+      "title": "Thesis Research",
+      "credits": 3,
+      "schedule_type": "Masters Thesis",
+      "instructional_method": "Thesis",
+      "part_of_term": "1",
+      "instructor": "Amy J Phelps",
+      "meetings": []
+    },
+    {
+      "crn": "16920",
+      "course": "CHEM 6640",
+      "section": "018",
+      "title": "Thesis Research",
+      "credits": 3,
+      "schedule_type": "Masters Thesis",
+      "instructional_method": "Thesis",
+      "part_of_term": "1",
+      "instructor": "Kathryn Hosbein Cottone",
+      "meetings": []
+    },
+    {
+      "crn": "16778",
+      "course": "CHEM 6800",
+      "section": "001",
+      "title": "Thesis Defense",
+      "credits": 1,
+      "schedule_type": "Seminar",
+      "instructional_method": "Independent Study",
+      "part_of_term": "1",
+      "instructor": "Kathryn Hosbein Cottone",
+      "meetings": []
+    },
+    {
+      "crn": "16881",
+      "course": "CHEM 6800",
+      "section": "002",
+      "title": "Thesis Defense",
+      "credits": 1,
+      "schedule_type": "Seminar",
+      "instructional_method": "Independent Study",
+      "part_of_term": "1",
+      "instructor": "Chengshan Wang",
+      "meetings": []
+    },
+    {
+      "crn": "16882",
+      "course": "CHEM 6800",
+      "section": "003",
+      "title": "Thesis Defense",
+      "credits": 1,
+      "schedule_type": "Seminar",
+      "instructional_method": "Independent Study",
+      "part_of_term": "1",
+      "instructor": "TBA",
+      "meetings": []
+    },
+    {
+      "crn": "16883",
+      "course": "CHEM 6800",
+      "section": "004",
+      "title": "Thesis Defense",
+      "credits": 1,
+      "schedule_type": "Seminar",
+      "instructional_method": "Independent Study",
+      "part_of_term": "1",
+      "instructor": "TBA",
+      "meetings": []
+    },
+    {
+      "crn": "16884",
+      "course": "CHEM 6800",
+      "section": "005",
+      "title": "Thesis Defense",
+      "credits": 1,
+      "schedule_type": "Seminar",
+      "instructional_method": "Independent Study",
+      "part_of_term": "1",
+      "instructor": "TBA",
+      "meetings": []
+    },
+    {
+      "crn": "16885",
+      "course": "CHEM 6800",
+      "section": "006",
+      "title": "Thesis Defense",
+      "credits": 1,
+      "schedule_type": "Seminar",
+      "instructional_method": "Independent Study",
+      "part_of_term": "1",
+      "instructor": "TBA",
       "meetings": []
     },
     {
@@ -3945,6 +4107,27 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
+      "instructor": "TBA",
+      "meetings": [
+        {
+          "days": "MW",
+          "start": "14:20",
+          "end": "15:45",
+          "location": "TBA",
+          "start_date": "2027-01-19",
+          "end_date": "2027-05-06"
+        }
+      ]
+    },
+    {
+      "crn": "16668",
+      "course": "CSCI 4160",
+      "section": "002",
+      "title": "Compiler Design and Software Development",
+      "credits": 3,
+      "schedule_type": "Lecture",
+      "instructional_method": "Conventional Methodology",
+      "part_of_term": "1",
       "instructor": "Zhijiang Dong",
       "meetings": [
         {
@@ -4040,6 +4223,42 @@
           "end_date": "2027-05-06"
         }
       ]
+    },
+    {
+      "crn": "16666",
+      "course": "CSCI 4600",
+      "section": "001",
+      "title": "Independent Study in Computer Science",
+      "credits": 3,
+      "schedule_type": "Independent Study",
+      "instructional_method": "Independent Study",
+      "part_of_term": "1",
+      "instructor": "Medha S Sarkar",
+      "meetings": []
+    },
+    {
+      "crn": "16685",
+      "course": "CSCI 4600",
+      "section": "002",
+      "title": "Independent Study in Computer Science",
+      "credits": 1,
+      "schedule_type": "Independent Study",
+      "instructional_method": "Independent Study",
+      "part_of_term": "1",
+      "instructor": "Medha S Sarkar",
+      "meetings": []
+    },
+    {
+      "crn": "16808",
+      "course": "CSCI 4600",
+      "section": "003",
+      "title": "Independent Study in Computer Science",
+      "credits": 1,
+      "schedule_type": "Independent Study",
+      "instructional_method": "Independent Study",
+      "part_of_term": "1",
+      "instructor": "Medha S Sarkar",
+      "meetings": []
     },
     {
       "crn": "11786",
@@ -4336,6 +4555,18 @@
       ]
     },
     {
+      "crn": "16999",
+      "course": "CSCI 6640",
+      "section": "001",
+      "title": "Thesis Research",
+      "credits": 1,
+      "schedule_type": "Masters Thesis",
+      "instructional_method": "Thesis",
+      "part_of_term": "1",
+      "instructor": "Arpan Man Sainju",
+      "meetings": []
+    },
+    {
       "crn": "16429",
       "course": "CSCI 6700",
       "section": "001",
@@ -4355,6 +4586,18 @@
           "end_date": "2027-05-06"
         }
       ]
+    },
+    {
+      "crn": "16679",
+      "course": "CSCI 6900",
+      "section": "001",
+      "title": "Independent Study in Computer Science",
+      "credits": 3,
+      "schedule_type": "Independent Study",
+      "instructional_method": "Independent Study",
+      "part_of_term": "1",
+      "instructor": "Arpan Man Sainju",
+      "meetings": []
     },
     {
       "crn": "15062",
@@ -5235,7 +5478,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Asntr Wasala Ambahera",
       "meetings": [
         {
           "days": "MW",
@@ -5256,7 +5499,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Asntr Wasala Ambahera",
       "meetings": [
         {
           "days": "TR",
@@ -5277,7 +5520,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Asntr Wasala Ambahera",
       "meetings": [
         {
           "days": "MWF",
@@ -5298,7 +5541,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Distance Lrn: Online",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Tricia Ann Rushton",
       "meetings": []
     },
     {
@@ -5439,7 +5682,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Karen Leigh Lonis",
       "meetings": [
         {
           "days": "MWF",
@@ -5460,7 +5703,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Mark Onons Ikhifa",
       "meetings": [
         {
           "days": "TR",
@@ -5481,7 +5724,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Karen Leigh Lonis",
       "meetings": [
         {
           "days": "TR",
@@ -5502,7 +5745,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Rongjin Huang",
       "meetings": [
         {
           "days": "TR",
@@ -5523,7 +5766,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Rongjin Huang",
       "meetings": [
         {
           "days": "TR",
@@ -5544,7 +5787,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Ginger Holmes Rowell",
       "meetings": [
         {
           "days": "MW",
@@ -5565,7 +5808,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Andrea Faye Dubois",
       "meetings": [
         {
           "days": "MW",
@@ -5586,7 +5829,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Joel E Rowlett",
       "meetings": [
         {
           "days": "TR",
@@ -5619,7 +5862,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Distance Lrn: Online",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Jennifer Julia Kaplan",
       "meetings": []
     },
     {
@@ -5874,7 +6117,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "John William Schmidt",
       "meetings": [
         {
           "days": "TR",
@@ -5895,7 +6138,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "John William Schmidt",
       "meetings": [
         {
           "days": "TR",
@@ -5916,7 +6159,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Distance Lrn: Online",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Rebecca Truitt Viglione",
       "meetings": []
     },
     {
@@ -5928,7 +6171,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Distance Lrn: Online",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Rebecca Truitt Viglione",
       "meetings": []
     },
     {
@@ -5940,7 +6183,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Distance Lrn: Online",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Rebecca Truitt Viglione",
       "meetings": []
     },
     {
@@ -5952,7 +6195,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "Angela Gail Givens",
+      "instructor": "TBA",
       "meetings": []
     },
     {
@@ -5964,7 +6207,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Karen Leigh Lonis",
       "meetings": [
         {
           "days": "MWF",
@@ -5985,7 +6228,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Joel E Rowlett",
       "meetings": [
         {
           "days": "TR",
@@ -6006,7 +6249,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Melody Jeane Elrod",
       "meetings": [
         {
           "days": "MWF",
@@ -6027,7 +6270,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Edgar Ivan Lozano",
       "meetings": [
         {
           "days": "TR",
@@ -6048,7 +6291,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "K T Wheaton",
       "meetings": [
         {
           "days": "MW",
@@ -6069,7 +6312,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Joel E Rowlett",
       "meetings": [
         {
           "days": "TR",
@@ -6090,7 +6333,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Clifford Nzyoka Jones",
       "meetings": [
         {
           "days": "MWF",
@@ -6111,7 +6354,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Distance Lrn: Online",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Tricia Ann Rushton",
       "meetings": []
     },
     {
@@ -6123,7 +6366,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Distance Lrn: Online",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Tricia Ann Rushton",
       "meetings": []
     },
     {
@@ -6135,7 +6378,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Distance Lrn: Online",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Tricia Ann Rushton",
       "meetings": []
     },
     {
@@ -6199,6 +6442,18 @@
       "meetings": []
     },
     {
+      "crn": "16906",
+      "course": "MATH 1710",
+      "section": "J06",
+      "title": "College Algebra",
+      "credits": 3,
+      "schedule_type": "Lecture",
+      "instructional_method": "Conventional Methodology",
+      "part_of_term": "1",
+      "instructor": "Angela Gail Givens",
+      "meetings": []
+    },
+    {
       "crn": "12671",
       "course": "MATH 1710",
       "section": "JD1",
@@ -6219,7 +6474,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Distance Lrn: Online",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "William Allen Jones",
       "meetings": []
     },
     {
@@ -6625,6 +6880,18 @@
       "meetings": []
     },
     {
+      "crn": "16866",
+      "course": "MATH 1710",
+      "section": "KD4",
+      "title": "College Algebra",
+      "credits": 3,
+      "schedule_type": "Lecture",
+      "instructional_method": "Distance Lrn: Online",
+      "part_of_term": "1",
+      "instructor": "William Elijah Puckett",
+      "meetings": []
+    },
+    {
       "crn": "10209",
       "course": "MATH 1720",
       "section": "001",
@@ -6633,7 +6900,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "John William Schmidt",
       "meetings": [
         {
           "days": "TR",
@@ -6654,7 +6921,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Victoria Hamlin",
       "meetings": [
         {
           "days": "MWF",
@@ -6683,7 +6950,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Carla Jayne Adamson",
       "meetings": [
         {
           "days": "MW",
@@ -6712,7 +6979,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Lin Tian",
       "meetings": [
         {
           "days": "MW",
@@ -6733,7 +7000,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Melody Jeane Elrod",
       "meetings": [
         {
           "days": "MTWR",
@@ -6754,7 +7021,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Melody Jeane Elrod",
       "meetings": [
         {
           "days": "MWF",
@@ -6783,7 +7050,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Victoria Hamlin",
       "meetings": [
         {
           "days": "MWF",
@@ -6812,7 +7079,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Melody Jeane Elrod",
       "meetings": [
         {
           "days": "MW",
@@ -6841,7 +7108,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Distance Lrn: Online",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Rebecca Sue Calahan",
       "meetings": []
     },
     {
@@ -6853,7 +7120,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Distance Lrn: Online",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Rebecca Sue Calahan",
       "meetings": []
     },
     {
@@ -6865,7 +7132,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Distance Lrn: Online",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Tammy Lee Jones",
       "meetings": []
     },
     {
@@ -6913,7 +7180,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Distance Lrn: Online",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "William Allen Jones",
       "meetings": []
     },
     {
@@ -6925,7 +7192,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Asntr Wasala Ambahera",
       "meetings": [
         {
           "days": "MW",
@@ -6946,7 +7213,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Zishan Fu",
       "meetings": [
         {
           "days": "MWF",
@@ -6967,7 +7234,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Nara Park",
       "meetings": [
         {
           "days": "TR",
@@ -6988,7 +7255,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Asntr Wasala Ambahera",
       "meetings": [
         {
           "days": "TR",
@@ -7009,7 +7276,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Distance Lrn: Online",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Scott Wray Boutte",
       "meetings": []
     },
     {
@@ -7021,7 +7288,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Distance Lrn: Online",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Rebecca Truitt Viglione",
       "meetings": []
     },
     {
@@ -7033,7 +7300,31 @@
       "schedule_type": "Lecture",
       "instructional_method": "Distance Lrn: Online",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Rebecca Truitt Viglione",
+      "meetings": []
+    },
+    {
+      "crn": "16983",
+      "course": "MATH 1810",
+      "section": "J01",
+      "title": "Applied Calculus I",
+      "credits": 3,
+      "schedule_type": "Lecture",
+      "instructional_method": "Conventional Methodology",
+      "part_of_term": "1",
+      "instructor": "William Allen Jones",
+      "meetings": []
+    },
+    {
+      "crn": "16984",
+      "course": "MATH 1810",
+      "section": "J02",
+      "title": "Applied Calculus I",
+      "credits": 3,
+      "schedule_type": "Lecture",
+      "instructional_method": "Conventional Methodology",
+      "part_of_term": "1",
+      "instructor": "William Allen Jones",
       "meetings": []
     },
     {
@@ -7045,7 +7336,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Julie Angela Hart Murdock",
       "meetings": [
         {
           "days": "MWF",
@@ -7074,7 +7365,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Carla Jayne Adamson",
       "meetings": [
         {
           "days": "MW",
@@ -7103,7 +7394,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Ameneh Mahrou Kassaee",
       "meetings": [
         {
           "days": "MTWR",
@@ -7124,7 +7415,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Ameneh Mahrou Kassaee",
       "meetings": [
         {
           "days": "MWF",
@@ -7153,7 +7444,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Victoria Hamlin",
       "meetings": [
         {
           "days": "MWF",
@@ -7182,7 +7473,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Ameneh Mahrou Kassaee",
       "meetings": [
         {
           "days": "MWF",
@@ -7211,7 +7502,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Victoria Hamlin",
       "meetings": [
         {
           "days": "MWF",
@@ -7240,7 +7531,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Carla Jayne Adamson",
       "meetings": [
         {
           "days": "MWF",
@@ -7269,7 +7560,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Julie Angela Hart Murdock",
       "meetings": [
         {
           "days": "MWF",
@@ -7298,7 +7589,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Distance Lrn: Online",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Ali S Arman",
       "meetings": []
     },
     {
@@ -7310,7 +7601,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Distance Lrn: Online",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Ali S Arman",
       "meetings": []
     },
     {
@@ -7322,7 +7613,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Julie Angela Hart Murdock",
       "meetings": [
         {
           "days": "MWF",
@@ -7351,7 +7642,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Julie Angela Hart Murdock",
       "meetings": [
         {
           "days": "MWF",
@@ -7380,7 +7671,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Nada Srour",
       "meetings": [
         {
           "days": "MWF",
@@ -7409,7 +7700,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Dovie Louise Kimmins",
       "meetings": [
         {
           "days": "MTWR",
@@ -7430,7 +7721,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Ameneh Mahrou Kassaee",
       "meetings": [
         {
           "days": "MW",
@@ -7471,7 +7762,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Xiaoya Zha",
       "meetings": [
         {
           "days": "TR",
@@ -7492,7 +7783,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Yanfang Liu",
       "meetings": [
         {
           "days": "MW",
@@ -7513,7 +7804,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Distance Lrn: Online",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Morgan Elizabeth Chappell",
       "meetings": []
     },
     {
@@ -7525,7 +7816,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Distance Lrn: Online",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Mary B Martin",
       "meetings": []
     },
     {
@@ -7537,7 +7828,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "David Christopher Stephens",
+      "instructor": "Dong Ye",
       "meetings": []
     },
     {
@@ -7549,7 +7840,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Sumeda Bandara Abeykoon",
       "meetings": [
         {
           "days": "MW",
@@ -7570,7 +7861,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Sumeda Bandara Abeykoon",
       "meetings": [
         {
           "days": "TR",
@@ -7591,7 +7882,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Sumeda Bandara Abeykoon",
       "meetings": [
         {
           "days": "TR",
@@ -7612,7 +7903,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Sumeda Bandara Abeykoon",
       "meetings": [
         {
           "days": "MWF",
@@ -7633,7 +7924,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Distance Lrn: Online",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Morgan Elizabeth Chappell",
       "meetings": []
     },
     {
@@ -7645,7 +7936,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Distance Lrn: Online",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Morgan Elizabeth Chappell",
       "meetings": []
     },
     {
@@ -7657,7 +7948,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Sumeda Bandara Abeykoon",
       "meetings": [
         {
           "days": "T",
@@ -7678,7 +7969,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Sumeda Bandara Abeykoon",
       "meetings": [
         {
           "days": "M",
@@ -7699,7 +7990,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Distance Lrn: Online",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Sumeda Bandara Abeykoon",
       "meetings": []
     },
     {
@@ -7711,7 +8002,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Donglin Wang",
       "meetings": [
         {
           "days": "TR",
@@ -7724,6 +8015,18 @@
       ]
     },
     {
+      "crn": "16907",
+      "course": "MATH 2530",
+      "section": "J01",
+      "title": "Applied Statistics II",
+      "credits": 3,
+      "schedule_type": "Lecture",
+      "instructional_method": "Conventional Methodology",
+      "part_of_term": "1",
+      "instructor": "Angela Gail Givens",
+      "meetings": []
+    },
+    {
       "crn": "10232",
       "course": "MATH 3070",
       "section": "001",
@@ -7732,7 +8035,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Alyson Elizabeth Lischka",
       "meetings": [
         {
           "days": "TR",
@@ -7774,7 +8077,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Dovie Louise Kimmins",
       "meetings": [
         {
           "days": "MWF",
@@ -7803,7 +8106,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Dovie Louise Kimmins",
       "meetings": [
         {
           "days": "MWF",
@@ -7832,7 +8135,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Paul T Klockenkemper",
       "meetings": [
         {
           "days": "TR",
@@ -7853,7 +8156,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Yixiang Wu",
       "meetings": [
         {
           "days": "MWF",
@@ -7874,7 +8177,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Chen-Chih Lai",
       "meetings": [
         {
           "days": "TR",
@@ -7895,7 +8198,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Wandi Ding",
       "meetings": [
         {
           "days": "MWF",
@@ -7916,7 +8219,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Jennifer Nickell Lovett",
       "meetings": [
         {
           "days": "TR",
@@ -7937,7 +8240,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Jeremy F Strayer",
       "meetings": [
         {
           "days": "MW",
@@ -7958,7 +8261,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Xiaoya Zha",
       "meetings": [
         {
           "days": "TR",
@@ -7979,7 +8282,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Sarah Kathleen Baxter",
       "meetings": [
         {
           "days": "MWF",
@@ -8000,7 +8303,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Yixiang Wu",
       "meetings": [
         {
           "days": "MW",
@@ -8021,7 +8324,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "David Christopher Stephens",
       "meetings": [
         {
           "days": "TR",
@@ -8042,7 +8345,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Abdulqayyum M Khaliq",
       "meetings": [
         {
           "days": "TR",
@@ -8063,7 +8366,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Michael Duane Hicks",
       "meetings": [
         {
           "days": "TR",
@@ -8084,7 +8387,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Michael Duane Hicks",
       "meetings": [
         {
           "days": "TR",
@@ -8105,7 +8408,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "John Charles Saunders",
       "meetings": [
         {
           "days": "TR",
@@ -8147,7 +8450,7 @@
       "schedule_type": "Seminar",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Lisa Bloomer Green",
       "meetings": [
         {
           "days": "TR",
@@ -8168,7 +8471,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Yixiang Wu",
       "meetings": [
         {
           "days": "MW",
@@ -8189,7 +8492,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "David Christopher Stephens",
       "meetings": [
         {
           "days": "TR",
@@ -8210,7 +8513,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Abdulqayyum M Khaliq",
       "meetings": [
         {
           "days": "TR",
@@ -8231,7 +8534,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Michael Duane Hicks",
       "meetings": [
         {
           "days": "TR",
@@ -8252,7 +8555,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "John Charles Saunders",
       "meetings": [
         {
           "days": "TR",
@@ -8273,7 +8576,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "John Charles Saunders",
       "meetings": [
         {
           "days": "MW",
@@ -8294,7 +8597,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Wandi Ding",
       "meetings": [
         {
           "days": "MW",
@@ -8315,7 +8618,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Chen-Chih Lai",
       "meetings": [
         {
           "days": "TR",
@@ -8328,6 +8631,30 @@
       ]
     },
     {
+      "crn": "16683",
+      "course": "MATH 7060",
+      "section": "001",
+      "title": "Independent Study",
+      "credits": 6,
+      "schedule_type": "Independent Study",
+      "instructional_method": "Independent Study",
+      "part_of_term": "1",
+      "instructor": "Abdulqayyum M Khaliq",
+      "meetings": []
+    },
+    {
+      "crn": "16741",
+      "course": "MATH 7060",
+      "section": "002",
+      "title": "Independent Study",
+      "credits": 3,
+      "schedule_type": "Independent Study",
+      "instructional_method": "Independent Study",
+      "part_of_term": "1",
+      "instructor": "Abdulqayyum M Khaliq",
+      "meetings": []
+    },
+    {
       "crn": "15829",
       "course": "MATH 7900",
       "section": "001",
@@ -8336,7 +8663,7 @@
       "schedule_type": "Lecture",
       "instructional_method": "Conventional Methodology",
       "part_of_term": "1",
-      "instructor": "TBA",
+      "instructor": "Alyson Elizabeth Lischka",
       "meetings": [
         {
           "days": "M",
@@ -8606,6 +8933,27 @@
           "days": "TR",
           "start": "14:40",
           "end": "17:40",
+          "location": "WISER PATTEN SCIENCE HALL 202",
+          "start_date": "2027-01-19",
+          "end_date": "2027-05-06"
+        }
+      ]
+    },
+    {
+      "crn": "16935",
+      "course": "PHYS 2011",
+      "section": "013",
+      "title": "Physics Problems Laboratory I",
+      "credits": 4,
+      "schedule_type": "Laboratory",
+      "instructional_method": "Other Non-conventional Media",
+      "part_of_term": "1",
+      "instructor": "Greggory Thomas McPherson",
+      "meetings": [
+        {
+          "days": "TR",
+          "start": "08:00",
+          "end": "11:00",
           "location": "WISER PATTEN SCIENCE HALL 202",
           "start_date": "2027-01-19",
           "end_date": "2027-05-06"

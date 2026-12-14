@@ -6,6 +6,7 @@ export default function Footer() {
       <div className="footer-inner">
         <div className="footer-cell">
           <p>Student-built planning tool. Confirm your plan with your academic advisor.</p>
+          <p className="footer-note">Includes proposed curriculum changes that are not in the published catalog yet.</p>
         </div>
         <div className="footer-cell">
           <span className="cell-label">Catalog year</span>

@@ -104,3 +104,5 @@
 .notice-warn { border-left-color: var(--warn); background: var(--warn-tint); }
 .notice-info { border-left-color: var(--blue); background: var(--blue-wash); }
 .notice-ok { border-left-color: var(--ok); background: var(--ok-tint); }
+
+.footer-note { margin-top: 0.25rem; font-size: 0.85em; color: var(--ink-3); }

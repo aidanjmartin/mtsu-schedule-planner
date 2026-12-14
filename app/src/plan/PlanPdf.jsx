@@ -95,7 +95,7 @@ export default function PlanPdf({ catalog, answers, result, name, logo, created,
         </View>
 
         <Text style={s.title}>Mechatronics Engineering Degree Plan</Text>
-        <Text style={s.meta}>Created {created}. Catalog year 2026-27.</Text>
+        <Text style={s.meta}>Created {created}. Catalog year 2026-27, with proposed curriculum changes that are not in the published catalog yet.</Text>
         {name ? <Text style={s.prepared}>Prepared for: {name}</Text> : null}
 
         <View style={s.summary}>
